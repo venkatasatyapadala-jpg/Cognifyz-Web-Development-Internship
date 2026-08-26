@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Satya Page</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+  body {
+    background-color: #f5f6fa;
+    font-family: Arial, sans-serif;
+  }
+
+  /* Navbar */
+  .navbar { background-color: #1976d2; }
+  .navbar .nav-link { color: white !important; }
+
+  /* Section headings */
+  h1.section-title {
+    background-color: #1976d2;
+    color: white;
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 5px;
+    margin-bottom: 30px;
+  }
+
+  /* Project Cards */
+  .card {
+    border-radius: 15px;
+    color: white;
+    transition: transform 0.3s;
+  }
+  .card:hover {
+    transform: translateY(-10px);
+  }
+
+  .card-1 { background: linear-gradient(135deg, #6a11cb, #2575fc); }
+  .card-2 { background: linear-gradient(135deg, #ff416c, #ff4b2b); }
+  .card-3 { background: linear-gradient(135deg, #11998e, #38ef7d); }
+  .card-4 { background: linear-gradient(135deg, #fc4a1a, #f7b733); }
+
+  .card .btn {
+    background-color: white;
+    color: #000;
+    font-weight: bold;
+  }
+
+  /* Skills */
+  .skill-label {
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+  .progress {
+    height: 25px;
+    border-radius: 12px;
+    background-color: #ddd;
+    margin-bottom: 20px;
+  }
+  .progress-bar {
+    font-weight: bold;
+  }
+
+  /* About Me */
+  #about img {
+    border-radius: 50%;
+    max-width: 200px;
+    margin-bottom: 20px;
+  }
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container">
+    <a class="navbar-brand" href="#">Satya Page</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Projects -->
+<div class="container my-5" id="projects">
+  <h1 class="section-title text-center">My Projects</h1>
+  <div class="row g-4">
+    <div class="col-md-3">
+      <div class="card card-1 p-3">
+        <h5>Project 1</h5>
+        <p>Interactive and modern UI.</p>
+        <a href="#" class="btn">Learn More</a>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card card-2 p-3">
+        <h5>Project 2</h5>
+        <p>Responsive design with Bootstrap.</p>
+        <a href="#" class="btn">Learn More</a>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card card-3 p-3">
+        <h5>Project 3</h5>
+        <p>Creative and professional UI/UX.</p>
+        <a href="#" class="btn">Learn More</a>
+      </div>
+    </div>
+    <div class="col-md-3">
+      <div class="card card-4 p-3">
+        <h5>Project 4</h5>
+        <p>High performance and SEO optimized.</p>
+        <a href="#" class="btn">Learn More</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- About Me -->
+<div class="container my-5" id="about">
+  <h1 class="section-title text-center">About Me</h1>
+  <div class="text-center">
+    <img src="https://via.placeholder.com/200" alt="Satya">
+    <p>Hello! I’m Satya, a passionate web developer. I create responsive, professional, and visually appealing websites using HTML, CSS, JavaScript, and Bootstrap.</p>
+  </div>
+</div>
+
+<!-- Skills -->
+<div class="container my-5" id="skills">
+  <h1 class="section-title text-center">Skills</h1>
+  <div class="row">
+    <div class="col-md-6">
+      <div class="skill-label">HTML</div>
+      <div class="progress">
+        <div class="progress-bar bg-primary" role="progressbar" style="width: 90%;">90%</div>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="skill-label">CSS</div>
+      <div class="progress">
+        <div class="progress-bar bg-success" role="progressbar" style="width: 85%;">85%</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

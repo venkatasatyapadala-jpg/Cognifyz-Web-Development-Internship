@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MySite - Responsive Task 2</title>
+<style>
+  /* Reset & basic styles */
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Arial, sans-serif; line-height: 1.6; }
+
+  /* Navbar styles */
+  nav {
+    background: #0d6efd;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+  }
+  nav .brand { font-size: 1.5rem; font-weight: bold; }
+  nav ul { display: flex; list-style: none; }
+  nav ul li { margin-left: 20px; }
+  nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+  }
+  nav ul li a:hover { color: #ffc107; }
+
+  /* Hamburger menu */
+  .hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+  }
+  .hamburger div {
+    width: 25px;
+    height: 3px;
+    background: white;
+    margin: 4px 0;
+  }
+
+  /* Sections */
+  section {
+    padding: 100px 20px 50px 20px; /* top padding offset for fixed navbar */
+  }
+  h1 { margin-bottom: 20px; color: #0d6efd; }
+  p { margin-bottom: 15px; }
+
+  /* Responsive & mobile menu */
+  @media (max-width: 768px) {
+    nav ul {
+      flex-direction: column;
+      width: 100%;
+      display: none;
+      background: #0d6efd;
+    }
+    nav ul.show {
+      display: flex;
+    }
+    nav ul li { margin: 15px 0; text-align: center; }
+    .hamburger { display: flex; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <div class="brand">MySite</div>
+  <div class="hamburger" onclick="toggleMenu()">
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+  <ul id="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- Sections -->
+<section id="home">
+  <h1>Welcome to MySite</h1>
+  <p>This page is responsive and mobile-friendly.</p>
+</section>
+
+<section id="about">
+  <h1>About Us</h1>
+  <p>We make websites that work on all devices.</p>
+</section>
+
+<section id="services">
+  <h1>Services</h1>
+  <p>Web design, development, responsive layouts.</p>
+</section>
+
+<section id="contact">
+  <h1>Contact</h1>
+  <p>Email: info@example.com</p>
+</section>
+
+<script>
+  function toggleMenu() {
+    document.getElementById('nav-links').classList.toggle('show');
+  }
+</script>
+
+</body>
+</html>
